@@ -99,11 +99,6 @@ function renderWork(work) {
 </div>
 
 <div class="detail-section">
-  <h3>📐 ゲージ</h3>
-  <p>${escapeHtml(work.gauge) || "未登録"}</p>
-</div>
-
-<div class="detail-section">
   <h3>🧷 使用素材</h3>
   <p>${escapeHtml(work.material) || "未登録"}</p>
 </div>

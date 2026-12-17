@@ -1373,7 +1373,7 @@ input::placeholder, textarea::placeholder { color: #b7a897; }
   .a5-print-row > span img { display: block; width: 7mm !important; height: 7mm !important; object-fit: contain; flex: 0 0 auto; }
   .a5-print-row > div { display: flex; align-items: center; min-width: 0; padding: 1.5mm 2.5mm !important; background: #fff !important; overflow-wrap: anywhere; white-space: pre-wrap; }
   .a5-print-long-row { min-height: 11mm !important; }
-  .a5-print-long-row > div { align-items: flex-start; }
+  .a5-print-long-row > div { align-items: center; }
   .a5-print-bottom { display: grid; grid-template-columns: minmax(0, 1fr) 50mm !important; gap: 2mm !important; align-items: stretch; min-width: 0; margin-top: 2mm !important; break-inside: avoid; }
   .a5-print-memo, .a5-print-yarn-swatch { position: relative; box-sizing: border-box !important; min-width: 0; height: 50mm !important; min-height: 50mm !important; border: .35mm solid #d9a98d !important; border-top: .35mm solid #d9a98d !important; border-right: .35mm solid #d9a98d !important; border-bottom: .35mm solid #d9a98d !important; border-left: .35mm solid #d9a98d !important; border-radius: 2.5mm !important; background: #fff !important; display: flex; flex-direction: column; overflow: hidden !important; }
   .a5-print-memo > strong, .a5-print-yarn-swatch > strong { display: flex; align-items: center; justify-content: flex-start !important; text-align: left !important; gap: 2mm !important; min-height: 10mm !important; padding: 1.5mm 3mm !important; color: #694b3d; border-bottom: .3mm dashed #d9a98d !important; font-family: "Yu Mincho", "Noto Serif JP", serif; font-size: 9pt !important; font-weight: 600; letter-spacing: .5mm !important; }

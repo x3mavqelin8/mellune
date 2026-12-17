@@ -151,7 +151,6 @@ registerForm.addEventListener("submit", async (event) => {
   const yarnIds = yarnUsages.map((item) => item.yarnId);
   const needle = document.getElementById("work-needle").value.trim();
   const material = document.getElementById("work-material").value.trim();
-  const gauge = document.getElementById("work-gauge").value.trim();
   const reference = document.getElementById("work-reference").value.trim();
   const comment = document.getElementById("work-comment").value.trim();
   const memo = document.getElementById("work-memo").value.trim();
@@ -180,7 +179,6 @@ registerForm.addEventListener("submit", async (event) => {
     yarnUsages: yarnUsages,
     needle: needle,
     material: material,
-    gauge: gauge,
     reference: reference,
     comment: comment,
     memo: memo,
